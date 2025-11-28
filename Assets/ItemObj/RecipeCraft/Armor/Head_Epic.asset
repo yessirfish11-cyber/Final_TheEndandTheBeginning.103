@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d2f352365b477547945c379fe96ec48, type: 3}
+  m_Name: Head_Epic
+  m_EditorClassIdentifier: 
+  recipeItems:
+  - {fileID: 11400000, guid: 0c794a029cf7e7f43a959e49b560fbe3, type: 2}
+  - {fileID: 11400000, guid: 1e4600245d92d3242a11643edb0bc10f, type: 2}
+  - {fileID: 11400000, guid: 0c794a029cf7e7f43a959e49b560fbe3, type: 2}
+  - {fileID: 11400000, guid: 2a8df3b4ccfc534488a78d157d1a0f33, type: 2}
+  - {fileID: 11400000, guid: 39c4b936b66f28a488b559f64119b82c, type: 2}
+  - {fileID: 11400000, guid: 2a8df3b4ccfc534488a78d157d1a0f33, type: 2}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  outputItem: {fileID: 11400000, guid: 1d4e45d805621de4bacfaac1e8be9f34, type: 2}
+  outputStack: 1

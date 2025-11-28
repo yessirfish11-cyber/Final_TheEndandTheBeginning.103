@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1351870999136732932
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -24.88967
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.603
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -31.854967
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4461081314600813408, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5597626350104039032, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      propertyPath: m_Name
+      value: Chest_Medium Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5597626350104039032, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1317310209006419387}
+    - targetCorrespondingSourceObject: {fileID: 5597626350104039032, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8614106999735288854}
+  m_SourcePrefab: {fileID: 100100000, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+--- !u!1 &6875883928899799420 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5597626350104039032, guid: bf9db23ee0a25014cbf5a8222b9620a8, type: 3}
+  m_PrefabInstance: {fileID: 1351870999136732932}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &1317310209006419387
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6875883928899799420}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.24466987
+  m_Height: 0.41080463
+  m_Direction: 1
+  m_Center: {x: 0.000000014901161, y: -0.023798048, z: -0.012255199}
+--- !u!114 &8614106999735288854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6875883928899799420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e5e66a918734cd47867714bafdddbc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  item: {fileID: 11400000, guid: 28d46baaf57cdd749b8fe8b653530171, type: 2}
+  amount: 1
+  SoundPickUp: {fileID: 8300000, guid: 7518a902b6b7b764ba404db39f1983c9, type: 3}
+  DefenseBonus: 10
+  SoundBody: {fileID: 8300000, guid: 8bfd4ef1fcbaff84486175c5cf89c5d0, type: 3}

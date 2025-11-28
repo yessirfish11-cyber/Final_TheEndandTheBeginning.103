@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64860b117cc693847977def1e9112d0a, type: 3}
+  m_Name: Sword_Epic
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: 158be32ff2ccad14e8831bd617f89478, type: 3}
+  itemName: SwordEpic
+  maxStack: 1
+  gamePrefab: {fileID: 7503839359189505203, guid: 4592d7cb8a5ebd64192aa9ee5e4afaef, type: 3}
+  itemType: 2
+  equipmentType: 1

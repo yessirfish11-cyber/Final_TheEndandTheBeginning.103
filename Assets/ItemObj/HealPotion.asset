@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c203840da5b7c147b126e2f177c1754, type: 3}
+  m_Name: HealPotion
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: e52ea25af699fd445b7046374f81a5b9, type: 3}
+  itemName: 
+  maxStack: 5
+  gamePrefab: {fileID: 4999420234019563165, guid: e96e3da5e80068041a54efd4d9be9c35, type: 3}
+  itemType: 1
+  equipmentType: 0
+  healAmount: 20
